@@ -33,7 +33,11 @@ Building immersive experiences, software applications and interactive systems.
 
 ### 🚀 Featured Projects
 
-Projects coming soon.
+#### [Nomivaro](https://github.com/ChristosNotis/nomivaro)
+
+An Android app for tracking income, expenses, and account balances, built with **Flutter and Dart**. Transaction changes update balances, and **Hive** stores data locally.
+
+[View source code](https://github.com/ChristosNotis/nomivaro) · [Android release](https://github.com/ChristosNotis/nomivaro/releases/latest)
 
 ---
 

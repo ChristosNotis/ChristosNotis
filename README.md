@@ -39,6 +39,12 @@ An Android app for tracking income, expenses, and account balances, built with *
 
 [View source code](https://github.com/ChristosNotis/nomivaro) · [Android release](https://github.com/ChristosNotis/nomivaro/releases/latest)
 
+#### [Fenwick & Segment Trees](https://github.com/ChristosNotis/fenwick-segment-trees)
+
+A collaborative postgraduate project focused on **algorithm design, data structures and performance optimization** in Python. Includes optimized implementations, reproducible benchmarks, automated testing with **GitHub Actions**, and an interactive **Streamlit** dashboard.
+
+[View source code](https://github.com/ChristosNotis/fenwick-segment-trees) · [Experimental results](https://github.com/ChristosNotis/fenwick-segment-trees/tree/main/results)
+
 ---
 
 ### 📫 Connect with Me
